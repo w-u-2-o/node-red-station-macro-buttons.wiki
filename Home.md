@@ -2,10 +2,6 @@
 
 A Windows Node Red flow to implement macro operations for my other Node Red flows.
 
-SCREENSHOTS
-
-Screenshots can be found in the Github Wiki entry for this repository.
-
 INTRODUCTION
 
 This implementation is highly specific to my particular amateur radio station. Nevertheless, it may be useful in part to other efforts, and as an example.
